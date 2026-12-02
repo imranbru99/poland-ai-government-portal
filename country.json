@@ -1,0 +1,419 @@
+{
+  "name": "Poland",
+  "slug": "poland",
+  "iso2": "PL",
+  "accent": "#DC143C",
+  "capital": "Warsaw",
+  "officialName": "Republic of Poland",
+  "tagline": "Warsaw desks for the Tusk government and the Nawrocki presidency",
+  "population": "About 38 million",
+  "departmentsOnline": 6,
+  "languages": [
+    "Polish"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Names Prime Minister Donald Tusk and President Karol Nawrocki",
+    "Uses the National Health Fund and ZUS rather than generic counters",
+    "Routes by voivodeship, powiat and gmina, from Warsaw and Kraków to Gdańsk and Katowice"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "interior",
+    "family-labour",
+    "infrastructure"
+  ],
+  "nationalFocus": "NFZ and ZUS files, then the voivodeship, powiat and gmina.",
+  "geo": {
+    "levels": [
+      "Voivodeship",
+      "Powiat",
+      "Gmina"
+    ],
+    "regions": [
+      {
+        "name": "Mazowieckie",
+        "districts": [
+          {
+            "name": "Warsaw",
+            "areas": [
+              "Śródmieście",
+              "Mokotów"
+            ]
+          },
+          {
+            "name": "Piaseczno",
+            "areas": [
+              "Piaseczno",
+              "Konstancin"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Małopolskie",
+        "districts": [
+          {
+            "name": "Kraków",
+            "areas": [
+              "Stare Miasto",
+              "Nowa Huta"
+            ]
+          },
+          {
+            "name": "Wieliczka",
+            "areas": [
+              "Wieliczka",
+              "Niepołomice"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pomorskie",
+        "districts": [
+          {
+            "name": "Gdańsk",
+            "areas": [
+              "Śródmieście",
+              "Wrzeszcz"
+            ]
+          },
+          {
+            "name": "Sopot",
+            "areas": [
+              "Sopot",
+              "Karlikowo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Śląskie",
+        "districts": [
+          {
+            "name": "Katowice",
+            "areas": [
+              "Śródmieście",
+              "Ligota"
+            ]
+          },
+          {
+            "name": "Gliwice",
+            "areas": [
+              "Gliwice",
+              "Sośnica"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The Council of Ministers is accountable to the Sejm. The President is head of state.",
+  "executive": "President Karol Nawrocki is head of state. Donald Tusk is Prime Minister, leading the government that won confidence on 12 December 2023 and remains in office. Checked 2 December 2026.",
+  "repoDescription": "Poland citizen desk for Prime Minister Donald Tusk's Council of Ministers, including the National Health Fund, ZUS, and the Ministry of Finance and Economy.",
+  "sources": [
+    "https://www.gov.pl/",
+    "https://en.wikipedia.org/wiki/Third_Tusk_cabinet"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The health ministry steers the National Health Fund, which pays for insured care, and the public-health rules the voivodeships apply.",
+      "services": [
+        {
+          "name": "NFZ insurance check",
+          "description": "Check whether a person is insured with the National Health Fund."
+        },
+        {
+          "name": "Primary-care declaration",
+          "description": "File a declaration with a primary-care clinic in your gmina."
+        },
+        {
+          "name": "Hospital referral status",
+          "description": "Ask a hospital whether an NFZ referral has been received."
+        }
+      ],
+      "commonIssues": [
+        "Insurance missing because the employer report is late",
+        "Declaration still points at a clinic in the old powiat",
+        "Referral missing the clinic reference"
+      ],
+      "documentTips": [
+        "The PESEL is required.",
+        "Update the address before you file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check NFZ insurance",
+          "steps": [
+            {
+              "title": "Quote the PESEL",
+              "body": "A name search is not how NFZ opens the record."
+            },
+            {
+              "title": "Update the address",
+              "body": "The clinic list follows the registered address."
+            },
+            {
+              "title": "Quote the reference",
+              "body": "The hospital will not search on a first name alone."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The education ministry covers schools and the school records gminas and cities keep for enrolment.",
+      "services": [
+        {
+          "name": "School enrolment",
+          "description": "Enrol a child in a public school for the gmina of residence."
+        },
+        {
+          "name": "School-certificate copy",
+          "description": "Request a school certificate for work or further study."
+        },
+        {
+          "name": "Scholarship status",
+          "description": "Check a state scholarship file already lodged."
+        }
+      ],
+      "commonIssues": [
+        "School says the address is outside the catchment",
+        "Certificate name differs from the identity card",
+        "Status request missing the file number"
+      ],
+      "documentTips": [
+        "The residence registration and the birth record are required.",
+        "Quote the school and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Enrol a child in a public school",
+          "steps": [
+            {
+              "title": "Prove the address",
+              "body": "A relative's letter is not the residence record."
+            },
+            {
+              "title": "Match the identity card",
+              "body": "A later name change needs the civil document."
+            },
+            {
+              "title": "Use the acknowledgement",
+              "body": "The ministry will not search on a first name alone."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance and Economy",
+      "icon": "Receipt",
+      "description": "The finance and economy ministry steers the National Revenue Administration for tax identification and filings.",
+      "services": [
+        {
+          "name": "Tax-identification request",
+          "description": "Request a tax identification number for a person or a firm."
+        },
+        {
+          "name": "Tax-clearance request",
+          "description": "Request a clearance a public tender has asked for."
+        },
+        {
+          "name": "Receipt copy",
+          "description": "Ask for a copy of a tax payment already made."
+        }
+      ],
+      "commonIssues": [
+        "Request refused because the PESEL or NIP data do not match",
+        "Clearance older than the tender window",
+        "Copy requested without the reference"
+      ],
+      "documentTips": [
+        "The identity document and the name must agree.",
+        "Quote the tax number and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a tax identification number",
+          "steps": [
+            {
+              "title": "Match the identity",
+              "body": "A trading name is not the taxpayer."
+            },
+            {
+              "title": "Quote the tax number",
+              "body": "A company name can match more than one file."
+            },
+            {
+              "title": "Give the reference",
+              "body": "A month alone can match many payments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of the Interior and Administration",
+      "icon": "Shield",
+      "description": "The interior ministry covers identity cards, the population register and the police certificate of conduct.",
+      "services": [
+        {
+          "name": "Identity-card renewal",
+          "description": "Renew a Polish identity card at the gmina office."
+        },
+        {
+          "name": "Residence registration",
+          "description": "Register an address so other offices see the right gmina."
+        },
+        {
+          "name": "Conduct certificate",
+          "description": "Request a certificate of conduct for a stated purpose."
+        }
+      ],
+      "commonIssues": [
+        "Photo rejected",
+        "School and clinic still use the old address",
+        "Purpose does not match the employer letter"
+      ],
+      "documentTips": [
+        "The office publishes the photo rules. Bring the old card if you have it.",
+        "File the registration before those requests."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Renew an identity card",
+          "steps": [
+            {
+              "title": "Book the gmina",
+              "body": "Warsaw will not print a Kraków card."
+            },
+            {
+              "title": "File the address",
+              "body": "Other offices copy this register."
+            },
+            {
+              "title": "Match the purpose",
+              "body": "A certificate for one use is not reused for another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "family-labour",
+      "name": "Ministry of Family, Labour and Social Policy",
+      "icon": "HandHeart",
+      "description": "This ministry steers ZUS for social insurance and the family benefits that are not the tax office's child credit.",
+      "services": [
+        {
+          "name": "ZUS contribution question",
+          "description": "Ask ZUS why a contribution is missing."
+        },
+        {
+          "name": "Family-benefit application",
+          "description": "Apply for a family benefit through the gmina or ZUS as the rule requires."
+        },
+        {
+          "name": "Pension-start enquiry",
+          "description": "Ask when a ZUS pension file can be opened."
+        }
+      ],
+      "commonIssues": [
+        "Contribution posted to a previous account",
+        "Application missing the children's PESEL",
+        "File missing documented employment periods"
+      ],
+      "documentTips": [
+        "Quote the employer and the month.",
+        "Each child needs a PESEL."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask ZUS about a contribution",
+          "steps": [
+            {
+              "title": "Quote the month",
+              "body": "ZUS will not review a whole career in one visit."
+            },
+            {
+              "title": "List the children",
+              "body": "The office will not guess the household."
+            },
+            {
+              "title": "Bring the work papers",
+              "body": "ZUS cannot invent missing periods."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "infrastructure",
+      "name": "Ministry of Infrastructure",
+      "icon": "Bus",
+      "description": "The infrastructure ministry covers roads, rail policy and the driver-card rules the transport offices apply.",
+      "services": [
+        {
+          "name": "Driver-card renewal",
+          "description": "Renew a driver card at the transport office for your voivodeship."
+        },
+        {
+          "name": "Vehicle-record transfer",
+          "description": "Transfer a vehicle to a new owner in the vehicle record."
+        },
+        {
+          "name": "Road-project status",
+          "description": "Ask which investment covers a national road between two towns."
+        }
+      ],
+      "commonIssues": [
+        "Medical note older than the category allows",
+        "Still recorded to the seller",
+        "Local name does not match the project"
+      ],
+      "documentTips": [
+        "The office tells you if that category needs a medical note.",
+        "Both parties need the codes the record issues."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Renew a driver card",
+          "steps": [
+            {
+              "title": "Book the office",
+              "body": "A private note is used only if the rules accept it."
+            },
+            {
+              "title": "Use the codes",
+              "body": "Paying a fee does not transfer the name."
+            },
+            {
+              "title": "Give both towns",
+              "body": "A gmina nickname is not the project."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
